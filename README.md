@@ -1,6 +1,6 @@
 # How many hospitals are enough?
 
-A research website for **Finite-sample distribution bounds and hospital recruitment for multicentre validation**, by **Andrej Novak et al.**
+A research website for **Hospital recruitment and finite-sample distributional inference for multicentre validation**, by **Andrej Novak et al.**
 
 ## Website
 
